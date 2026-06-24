@@ -3,8 +3,7 @@
 
 Welcome to my local DevOps learning lab! This repository is used to practice foundational **Git operations**, **Python scripting**, and **automation engineering**.
 
-I am new on this but i will make myself proud
-
+I am new on this but i will make myself and my family proud 
 ---
 
 ## 🛠️ My Skill Checklist
