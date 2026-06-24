@@ -3,13 +3,13 @@
 
 Welcome to my local DevOps learning lab! This repository is used to practice foundational **Git operations**, **Python scripting**, and **automation engineering**.
 
-<<<<<<< HEAD
+
 I am new on this but i will make myself and my family proud and happy
-=======
+
 I am new on this but i will make myself and my family proud 
 
 Impossibility only resides in the mind
->>>>>>> main
+
 ---
 
 ## 🛠️ My Skill Checklist
